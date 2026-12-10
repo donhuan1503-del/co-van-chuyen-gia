@@ -94,5 +94,15 @@ KB.push(
  ],
  warn:"Nội dung lấy từ bản PDF gốc dạng ảnh, đọc bằng OCR: số liệu then chốt đã đối chiếu nhưng chưa đọc hết các điều về hồ sơ, trình tự, thu hồi, mức xử phạt. Nghị định chưa có hiệu lực đến 05/12/2026; trước ngày đó vẫn áp dụng NĐ 219/2025. Cần đối chiếu bản gốc trước khi áp dụng.",
  tip:"Rà danh sách NLĐ nước ngoài của khách hàng: GPLĐ nào hết hạn sau 05/12/2026, ai là chủ sở hữu/thành viên góp vốn từ 3 tỷ (có thể thuộc diện không cấp GPLĐ nhưng vẫn cần giấy xác nhận), hồ sơ nộp dở dang trước 05/12.",
- q:"Ông A là người nước ngoài, thành viên góp vốn 3,5 tỷ đồng vào công ty TNHH tại Việt Nam và làm giám đốc. Theo NĐ 393/2026/NĐ-CP ông A có cần GPLĐ không, và nghị định áp dụng từ khi nào?",chk:["khong thuoc dien","3 ty","giay xac nhan","05/12/2026","219/2025"]}
+ q:"Ông A là người nước ngoài, thành viên góp vốn 3,5 tỷ đồng vào công ty TNHH tại Việt Nam và làm giám đốc. Theo NĐ 393/2026/NĐ-CP ông A có cần GPLĐ không, và nghị định áp dụng từ khi nào?",chk:["khong thuoc dien","3 ty","giay xac nhan","05/12/2026","219/2025"]},
+
+{id:"ld_nd424",d:"laodong",t:"Nghị định 424/2026/NĐ-CP - mức đóng vào Quỹ bảo hiểm TNLĐ, BNN (thay NĐ 58/2020)",conf:1,v:"12/2026",
+ law:"Nghị định 424/2026/NĐ-CP ngày 27/11/2026 của Chính phủ (đã đọc bản gốc PDF ký số trên baohiemxahoidientu.vn, Điều 3, 7, 8); hiệu lực 01/02/2027",
+ sec:[
+ {h:"Mức đóng (Điều 3)",l:["NSDLĐ đóng hằng tháng trên quỹ tiền lương làm căn cứ đóng BHXH: 0,3% từ khi nghị định có hiệu lực đến hết 31/12/2027; 0,5% từ 01/01/2028.","Không áp dụng cho người giúp việc gia đình.","0% trong 12 tháng kể từ tháng thành lập/chuyển đổi: doanh nghiệp mới thành lập từ hợp tác xã hoặc chuyển đổi từ hộ kinh doanh, có từ 01 đến 10 NLĐ thuộc diện BHXH bắt buộc; áp dụng cho doanh nghiệp thành lập/chuyển đổi từ ngày nghị định có hiệu lực đến hết 31/12/2030.","Trong thời gian 0%, từ tháng có trên 10 NLĐ phải đóng 0,3% hoặc 0,5% theo mốc thời gian. Thời gian đóng 0% vẫn được tính hưởng chế độ TNLĐ-BNN.","Doanh nghiệp, HTX, hộ kinh doanh nông-lâm-ngư-diêm nghiệp trả lương theo sản phẩm, khoán: đóng hằng tháng, 03 tháng hoặc 06 tháng một lần."]},
+ {h:"Hiệu lực và chuyển tiếp (Điều 7, 8)",l:["Hiệu lực từ 01/02/2027; NĐ 58/2020/NĐ-CP và khoản 2 Điều 43 NĐ 158/2025/NĐ-CP hết hiệu lực từ cùng ngày.","Hồ sơ xin đóng mức thấp theo NĐ 58/2020 đã nộp nhưng chưa giải quyết xong thì không xem xét tiếp; đơn vị đã có quyết định mức 0,3% thì giữ đến hết thời hạn quyết định, sau đó theo Điều 3.","Kỳ đóng 03/06 tháng bắc qua ngày hiệu lực: tính mức tương ứng từng khoảng thời gian trước/sau."]}
+ ],
+ warn:"Bản gốc là PDF ảnh, đọc bằng OCR; số liệu then chốt đã đối chiếu. Trước 01/02/2027 vẫn áp dụng NĐ 58/2020 (mức 0,5%, trừ trường hợp đã được giảm). Chưa có hướng dẫn thủ tục chi tiết của BHXH.",
+ tip:"Từ kỳ lương tháng 02/2027 điều chỉnh tỷ lệ NSDLĐ đóng quỹ TNLĐ-BNN xuống 0,3% trên phần mềm lương/BHXH; năm 2028 trở lại 0,5%. Rà doanh nghiệp mới chuyển đổi từ hộ kinh doanh có ≤10 lao động để áp mức 0%.",
+ q:"Công ty X chuyển đổi từ hộ kinh doanh tháng 03/2027, có 8 lao động tham gia BHXH bắt buộc. Theo NĐ 424/2026/NĐ-CP, mức đóng vào Quỹ TNLĐ-BNN là bao nhiêu và trong bao lâu? Nếu tháng thứ 6 tăng lên 12 lao động thì sao?",chk:["0%","12 thang","tren 10","0,3%","31/12/2030"]}
 );
